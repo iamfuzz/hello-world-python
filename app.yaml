@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: hello-world
-          image: python:latest
+          image: ${ECR_REPO}/hello-world-python:latest
           ports:
             - containerPort: 5000
